@@ -88,8 +88,8 @@
     <section class="section" aria-labelledby="plans-title">
       <h2 id="plans-title">Tarife</h2>
       <div class="plans">
-        <article class="feature"><h3>Basic</h3><p class="price">5,99 € <span class="muted">einmalig</span></p><p class="muted">Mitgliederverwaltung und Rechnungen.</p><a class="button primary" href="https://www.crohniq.ch/app.php?id=vereinsmanager#kaufen">Basic über Crohniq kaufen</a></article>
-        <article class="feature"><h3>Premium</h3><p class="price">15,99 € <span class="muted">insgesamt</span></p><p class="muted">Buchungen, Perioden und Periodenabschluss mit G&amp;V. Beim Upgrade von Basic werden 5,99 € angerechnet.</p><a class="button primary" href="https://www.crohniq.ch/app.php?id=vereinsmanager#kaufen">Premium über Crohniq kaufen</a></article>
+        <article class="feature"><h3>Basic</h3><p class="price">5,99 € <span class="muted">einmalig</span></p><p class="muted">Mitgliederverwaltung und Rechnungen.</p><a class="button primary" href="https://www.crohniq.ch/app.php?id=vereinsmanager#kaufen" data-paddle-price="pri_01m97kyqxb0bac56t1623v1avm">Basic kaufen</a></article>
+        <article class="feature"><h3>Premium</h3><p class="price">15,99 € <span class="muted">insgesamt</span></p><p class="muted">Buchungen, Perioden und Periodenabschluss mit G&amp;V. Beim Upgrade von Basic werden 5,99 € angerechnet.</p><a class="button primary" href="https://www.crohniq.ch/app.php?id=vereinsmanager#kaufen" data-paddle-price="pri_01m97m0m127evy9pqmxwp1x8kb">Premium kaufen</a></article>
       </div>
       <p class="muted">Die Bestellung läuft über Paddle. Die Zahlungsbestätigung kommt per E-Mail; Download und Lizenzcode senden wir separat an dieselbe Adresse.</p>
     </section>
@@ -98,5 +98,21 @@
     <span>© Crohniq · Oliver Thomas Krohn · Solothurn, Schweiz</span>
     <span><a href="https://www.crohniq.ch/">crohniq.ch</a> · <a href="mailto:Oliver.Krohn@active.ch">Oliver.Krohn@active.ch</a></span>
   </footer>
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  <script>
+    (function () {
+      if (!window.Paddle) return;
+      Paddle.Initialize({ token: "live_196cfe7338d6961c006cc455cf8" });
+      document.querySelectorAll("[data-paddle-price]").forEach(function (button) {
+        button.addEventListener("click", function (event) {
+          event.preventDefault();
+          Paddle.Checkout.open({
+            items: [{ priceId: button.getAttribute("data-paddle-price"), quantity: 1 }],
+            settings: { displayMode: "overlay", theme: "dark", locale: "de" }
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
