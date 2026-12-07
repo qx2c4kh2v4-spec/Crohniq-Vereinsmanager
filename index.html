@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2d">
+  <meta name="description" content="Crohniq Vereinsmanager – Mitglieder, Rollen und Vereinsrechnungen übersichtlich auf dem Mac verwalten.">
+  <title>Crohniq Vereinsmanager – Crohniq</title>
+  <link rel="icon" type="image/png" href="assets/vereinsmanager-icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #101a2d;
+      color: #f5f8fc;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 82% 15%, rgb(10 177 204 / 20%), transparent 34rem),
+        radial-gradient(ellipse at 8% 85%, rgb(105 202 103 / 12%), transparent 32rem),
+        #101a2d;
+      line-height: 1.65;
+    }
+    a { color: #83e7dc; text-underline-offset: .2em; }
+    a:hover { color: #b6ff92; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    header { padding: 28px 0; border-bottom: 1px solid rgb(255 255 255 / 10%); }
+    .brand { display: flex; align-items: center; gap: 12px; color: inherit; font-weight: 700; text-decoration: none; }
+    .brand img { width: 42px; height: 42px; border-radius: 12px; }
+    .hero { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 54px; padding-block: 84px; }
+    .eyebrow { color: #8fe6d9; font-size: .9rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 12ch; margin: .4rem 0 1rem; font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: 1.04; letter-spacing: -.045em; }
+    .lead { max-width: 58ch; color: #c4cfdf; font-size: 1.18rem; }
+    .hero img { display: block; width: min(100%, 390px); justify-self: center; border-radius: 24%; box-shadow: 0 28px 90px rgb(0 0 0 / 35%); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 10px 18px; border: 1px solid rgb(255 255 255 / 20%); border-radius: 12px; color: #f5f8fc; font-weight: 650; text-decoration: none; }
+    .button.primary { border-color: transparent; background: linear-gradient(110deg, #13aeca, #65d594); color: #091a28; }
+    .section { margin-bottom: 24px; padding: clamp(24px, 5vw, 46px); border: 1px solid rgb(255 255 255 / 11%); border-radius: 24px; background: rgb(255 255 255 / 4%); }
+    h2 { margin-top: 0; font-size: clamp(1.5rem, 3vw, 2rem); }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 26px; }
+    .feature { padding: 20px; border-radius: 16px; background: rgb(255 255 255 / 5%); }
+    .feature h3 { margin-top: 0; }
+    .muted { color: #bac6d8; }
+    .plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .price { margin: 0; font-size: 1.6rem; font-weight: 750; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 32px 0 48px; color: #bac6d8; }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; gap: 32px; padding-block: 54px; }
+      .hero img { width: min(72%, 300px); grid-row: 1; }
+      .features, .plans { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap"><a class="brand" href="https://www.crohniq.ch/">
+      <img src="assets/vereinsmanager-icon.png" alt="">
+      <span>Crohniq</span>
+    </a></div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">Vereinsverwaltung für macOS</p>
+        <h1 id="title">Dein Verein. Gut organisiert.</h1>
+        <p class="lead">Mitglieder, Rollen und Vereinsrechnungen an einem Ort – übersichtlich verwaltet mit dem Crohniq Vereinsmanager.</p>
+        <div class="actions">
+          <a class="button primary" href="https://www.crohniq.ch/app.php?id=vereinsmanager">Zur App auf Crohniq</a>
+          <a class="button" href="https://www.crohniq.ch/">crohniq.ch</a>
+        </div>
+      </div>
+      <img src="assets/vereinsmanager-icon.png" alt="App-Icon des Crohniq Vereinsmanagers" width="768" height="768">
+    </section>
+    <section class="section" aria-labelledby="features-title">
+      <h2 id="features-title">Was die App umfasst</h2>
+      <div class="features">
+        <article class="feature"><h3>Mitglieder &amp; Aufnahme</h3><p class="muted">Personen, Aufnahmen und Mitgliederdaten an einem Ort verwalten.</p></article>
+        <article class="feature"><h3>Rollen</h3><p class="muted">Mitglieds- und Website-Rollen nachvollziehbar pflegen.</p></article>
+        <article class="feature"><h3>Rechnungen</h3><p class="muted">Rechnungen ansehen und Zahlungsvorschläge prüfen.</p></article>
+      </div>
+      <p class="muted">Je nach Einrichtung kann die App mit Webling, WordPress, Apple-Kontakten und CloudKit verbunden werden. Premium-Buchungen und Periodenabschluss sind noch in Entwicklung.</p>
+    </section>
+    <section class="section" aria-labelledby="plans-title">
+      <h2 id="plans-title">Geplante Tarife</h2>
+      <div class="plans">
+        <article class="feature"><h3>Basic</h3><p class="price">5,99 € <span class="muted">einmalig</span></p><p class="muted">Mitgliederverwaltung und Rechnungen. 14 Tage kostenlos testen.</p></article>
+        <article class="feature"><h3>Premium</h3><p class="price">15,99 € <span class="muted">insgesamt</span></p><p class="muted">Geplant: Buchungen, Perioden und Periodenabschluss mit G&amp;V. Beim Upgrade von Basic sind 10,00 € Differenz vorgesehen.</p></article>
+      </div>
+      <p class="muted">Hinweis: Tarife, Test, Kauf und Download sind noch nicht freigeschaltet. Die Premium-Buchhaltungsfunktionen befinden sich in Entwicklung.</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© Crohniq · Oliver Thomas Krohn · Solothurn, Schweiz</span>
+    <span><a href="https://www.crohniq.ch/">crohniq.ch</a> · <a href="mailto:Oliver.Krohn@active.ch">Oliver.Krohn@active.ch</a></span>
+  </footer>
+</body>
+</html>
