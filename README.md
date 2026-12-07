@@ -7,4 +7,4 @@
 - App-Seite: https://www.crohniq.ch/app.php?id=vereinsmanager
 - Kontakt: Oliver.Krohn@active.ch
 
-Die Tarife und Premium-Buchhaltungsfunktionen sind als geplant gekennzeichnet. Es gibt noch keinen öffentlichen App-Download oder aktiven Checkout.
+Basic und Premium können auf der Produktseite über den bestehenden Crohniq-Paddle-Checkout gekauft werden. Paddle sendet die Zahlungsbestätigung; Download und Lizenzcode werden separat per E-Mail zugestellt. Ein öffentlicher App-Download ist derzeit nicht verlinkt.
